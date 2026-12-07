@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personvernerklæring – Rettvis</title>
+<meta name="description" content="Personvernerklæringen for Rettvis-appen: hva som lagres, hvorfor og hvordan du sletter det.">
+<link rel="icon" href="favicon.png">
+<style>
+@font-face { font-family: Bungee; src: url(Bungee.ttf); font-display: swap; }
+@font-face { font-family: Sedgwick; src: url(SedgwickAveDisplay.ttf); font-display: swap; }
+:root { --wall:#1C1A20; --paper:#F3EEE3; --ink:#16141A; --mute:#5D5560; --chalk:#ECE7F0; --chalkMute:#B9B2BF; --pink:#FF2E88; --yellow:#FFD400; --cyan:#22D3EE; --danger:#C0156A; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--wall); color: var(--ink); font: 16px/1.5 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-image: radial-gradient(rgba(255,255,255,.035) 1px, transparent 1px); background-size: 5px 5px; }
+main { max-width: 680px; margin: 0 auto; padding: 28px 16px 64px; display: flex; flex-direction: column; gap: 18px; }
+.piece { font-family: Sedgwick, Bungee, sans-serif; font-size: 64px; line-height: 1.05; color: var(--yellow); margin: 0; transform: rotate(-4deg); align-self: flex-start;
+  -webkit-text-stroke: 2px var(--ink); text-shadow: -3px -2px 0 var(--cyan), 3px 3px 0 var(--pink), 6px 6px 0 var(--pink), 9px 9px 0 var(--ink); }
+h1 { font-family: Bungee, sans-serif; font-weight: 400; color: var(--yellow); font-size: 28px; margin: 4px 0 0; text-shadow: 3px 3px 0 var(--pink); transform: rotate(-2deg); align-self: flex-start; }
+.meta { color: var(--chalkMute); font-size: 14px; margin: 0; }
+section, .intro { background: var(--paper); padding: 16px 18px; border-radius: 2px; box-shadow: 6px 8px 0 rgba(0,0,0,.3); }
+section.l { transform: rotate(-.3deg); } section.r { transform: rotate(.3deg); }
+h2 { font-family: Bungee, sans-serif; font-weight: 400; font-size: 18px; margin: 0 0 8px; }
+p { margin: 0 0 10px; } p:last-child, ul:last-child { margin-bottom: 0; }
+ul { margin: 0 0 10px; padding-left: 0; list-style: none; }
+li { position: relative; padding-left: 18px; margin-bottom: 6px; }
+li::before { content: "•"; position: absolute; left: 2px; color: var(--pink); font-weight: 700; }
+a { color: var(--danger); font-weight: 700; overflow-wrap: anywhere; }
+.meta a { color: var(--cyan); }
+</style>
+</head>
+<body>
+<main>
+<p class="piece" aria-hidden="true">Rettvis</p>
+<h1>Personvern</h1>
+<p class="meta">Personvernerklæring for appen Rettvis. Sist endret 7. desember 2026.</p>
+<div class="intro"><p>Rettvis er en app der du vurderer enkeltretter på spisesteder. Du trenger ingen konto, og vi spør aldri om navn, e-post eller telefonnummer. Her står hva som lagres, hvorfor, hvem som ser det og hvordan du sletter det.</p></div>
+<section class="l"><h2>Hvem er ansvarlig</h2><p>Behandlingsansvarlig er Henrik Johannessen. Spørsmål om personvern sender du til <a href="mailto:hrmedia.games@gmail.com">hrmedia.games@gmail.com</a>.</p></section>
+<section class="r"><h2>Hva som lagres</h2><p>Første gang du åpner appen, får telefonen en tilfeldig, anonym bruker-ID. Innloggingsnøkkelen ligger bare på telefonen din. Den anonyme brukeren er knyttet til dette:</p><ul><li>Profilen din: karisma, antall vurderinger, hvor ofte du traff de andres karakter, hvor mange «Stemte» og «Stemte ikke» du har fått, når profilen ble laget og når du sist la inn en vurdering.</li><li>Vurderingene dine: by, spisested, rett, kategori, karakter, kommentar, pris, om du ville bestilt igjen, om du spiste der, hentet selv eller fikk maten levert (og med hvilken app), svarene under «Hjelp neste person» og tidspunktet.</li><li>Bilder du legger til: appen gjør bildet mindre og lagrer det på nytt som JPEG før opplasting. Da følger ikke posisjon eller andre bildedata (EXIF) med.</li><li>Stemmer og rapporter: hvilken vurdering du stemte på eller rapporterte, svaret eller grunnen, hvor mye stemmen teller og når.</li><li>Tekniske logger hos Supabase: IP-adresse, tidspunkt og hvilken funksjon appen kalte. De brukes til drift og feilsøking og slettes automatisk etter kort tid.</li></ul><p>Appen ber ikke om posisjonen din. Kameraet og bildene dine brukes bare når du selv velger å legge til et bilde.</p></section>
+<section class="l"><h2>Hvorfor, og hva vi bygger på</h2><ul><li>For å vise vurderinger og toppliste og regne ut karisma. Grunnlaget er at du bruker tjenesten (personvernforordningen artikkel 6 nr. 1 b).</li><li>For å hindre juks og misbruk, for eksempel med grenser for hvor ofte du kan vurdere og stemme, og med rapporter. Grunnlaget er vår berettigede interesse i en pålitelig tjeneste (artikkel 6 nr. 1 f).</li></ul><p>Vi viser ikke reklame, bruker ikke analyse- eller sporingsverktøy og selger eller deler ikke data med annonsører.</p></section>
+<section class="r"><h2>Hva andre ser</h2><p>Andre ser vurderingen din, bildet, karismaen din og et pseudonym som «Smaker F4D». Ingen andre brukere kan se bruker-ID-en din eller koble vurderingene til deg som person.</p><p>Bilder ligger på en offentlig nettadresse. Alle som har lenken, kan åpne bildet. Ta bilde av maten, ikke av folk.</p><p>Det du skriver i kommentaren, kan alle lese. Ikke skriv navn eller andre opplysninger om deg selv eller andre.</p></section>
+<section class="l"><h2>Hvem som behandler dataene</h2><p>Dataene lagres hos Supabase, som er vår databehandler. Databasen og bildene ligger på servere i EU (Irland, regionen eu-west-1). Supabase bruker Amazon Web Services som underleverandør.</p><p>Supabase er et amerikansk selskap. Databehandleravtalen deres bruker EUs standard personvernbestemmelser for eventuell tilgang fra land utenfor EØS.</p><p>Google Play og App Store får opplysninger når du laster ned appen. Det styres av deres egne personvernregler.</p></section>
+<section class="r"><h2>Hvor lenge</h2><p>Profilen, vurderingene, bildene, stemmene og rapportene dine lagres til du sletter dem.</p><p>Sletter du appen uten å trykke «Slett mine data» først, blir dataene liggende på serveren. Siden profilen er anonym og nøkkelen lå på telefonen, kan verken du eller vi da finne ut hvilken profil som var din. Slett derfor dataene i appen før du fjerner den.</p></section>
+<section class="l"><h2>Slik sletter du</h2><ul><li>Én vurdering: åpne retten, finn vurderingen din og trykk «Slett». Vurderingen, bildet og stemmene og rapportene på den slettes.</li><li>Alt: gå til «Min dagbok», trykk «Slett mine data» og trykk en gang til for å bekrefte. Profilen, alle vurderingene, bildene, stemmene og rapportene dine slettes med en gang.</li></ul><p>Dette blir igjen etter sletting: karismaen andre fikk eller mistet på grunn av vurderingene og stemmene dine, og navnet på spisesteder og retter. De sier ikke noe om deg.</p></section>
+<section class="r"><h2>Rettighetene dine</h2><p>Etter personvernforordningen (GDPR) har du rett til innsyn i, retting og sletting av opplysningene om deg, til å begrense eller protestere mot behandlingen og til å få dataene utlevert (dataportabilitet).</p><p>Det meste ser og sletter du selv i appen. Vil du bruke en annen rettighet, skriv til <a href="mailto:hrmedia.games@gmail.com">hrmedia.games@gmail.com</a>. Vi svarer innen 30 dager. Fordi profilen er anonym, må vi kunne kjenne den igjen, for eksempel ved at du viser oss vurderingene dine i appen.</p><p>Mener du at vi bryter personvernreglene, kan du klage til Datatilsynet (<a href="https://www.datatilsynet.no">datatilsynet.no</a>).</p></section>
+<section class="l"><h2>Barn</h2><p>Rettvis er ikke for barn under 13 år.</p></section>
+<section class="r"><h2>Endringer</h2><p>Endrer vi erklæringen, legger vi ut den nye versjonen i appen og på <a href="https://henrik1505.github.io/rettvis-personvern/">https://henrik1505.github.io/rettvis-personvern/</a>. Datoen øverst viser når den sist ble endret.</p></section>
+</main>
+</body>
+</html>
